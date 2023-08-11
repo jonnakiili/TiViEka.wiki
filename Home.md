@@ -6,3 +6,9 @@
 
 ![image](https://github.com/jonnakiili/TiViEka/assets/142008956/18c248a4-9b31-4868-b4fc-d6198ef1f97d)
 
+| My favorite things | In order or importance |
+|---|---| 
+Raindrops on roses | 5
+Whiskers on kittens | 4 
+Bright copper kettles | 3
+Warm woolen mittens | 2 
