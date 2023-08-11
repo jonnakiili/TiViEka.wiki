@@ -12,3 +12,8 @@ Raindrops on roses | 5
 Whiskers on kittens | 4 
 Bright copper kettles | 3
 Warm woolen mittens | 2 
+
+```powershell
+$Tiedosto = "C:\users\ADM\Documents\newusers.csv
+&Uudetkäyttäjät = Get-ADUser -filter *
+```
