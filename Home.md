@@ -22,3 +22,6 @@ $Tiedosto = "C:\users\ADM\Documents\newusers.csv
 ( Sulje (Bracket) 
 [ hakasulku (Square bracket)
 } aaltosulje (curly bracket) 
+
+
+//\\
